@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-21T03:00:02.102688",
-  "gemelnet_last_modified": "2026-12-20T05:00:16.470598",
-  "pensyanet_last_modified": "2026-12-20T05:00:31.363618",
+  "fetched_at": "2026-12-22T03:00:02.209114",
+  "gemelnet_last_modified": "2026-12-21T05:00:17.449589",
+  "pensyanet_last_modified": "2026-12-21T05:00:33.098804",
   "funds": {
     "menora_pension": {
       "fund_id": "2063",
@@ -42,7 +42,8 @@
         "202607",
         "202608",
         "202609",
-        "202610"
+        "202610",
+        "202611"
       ],
       "tracks_meta": {
         "2009": "מנורה מבטחים פנסיה - כללי",
@@ -275,6 +276,12 @@
             "monthly_yield": -0.73,
             "ytd_yield": 7.25,
             "total_assets": 107949.25,
+            "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -0.97,
+            "ytd_yield": 6.21,
+            "total_assets": 106931.01,
             "management_fee": 0.15
           }
         },
@@ -627,6 +634,12 @@
             "monthly_yield": -0.36,
             "ytd_yield": 6.24,
             "total_assets": 19104.89,
+            "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -0.55,
+            "ytd_yield": 5.66,
+            "total_assets": 19237.06,
             "management_fee": 0.15
           }
         },
@@ -1016,6 +1029,12 @@
             "ytd_yield": 7.43,
             "total_assets": 37666.77,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -1.0,
+            "ytd_yield": 6.36,
+            "total_assets": 37867.18,
+            "management_fee": 0.15
           }
         },
         "2016": {
@@ -1404,6 +1423,12 @@
             "ytd_yield": 8.8,
             "total_assets": 23926.17,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -1.95,
+            "ytd_yield": 6.68,
+            "total_assets": 24532.41,
+            "management_fee": 0.15
           }
         },
         "2064": {
@@ -1647,6 +1672,12 @@
             "monthly_yield": 0.06,
             "ytd_yield": 6.15,
             "total_assets": 2689.43,
+            "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -0.72,
+            "ytd_yield": 5.38,
+            "total_assets": 2700.39,
             "management_fee": 0.15
           }
         },
@@ -2036,6 +2067,12 @@
             "ytd_yield": 8.24,
             "total_assets": 64815.19,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -1.34,
+            "ytd_yield": 6.79,
+            "total_assets": 64526.64,
+            "management_fee": 0.15
           }
         },
         "2212": {
@@ -2242,6 +2279,12 @@
             "ytd_yield": 3.37,
             "total_assets": 4641.21,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -0.1,
+            "ytd_yield": 3.27,
+            "total_assets": 4637.31,
+            "management_fee": 0.15
           }
         },
         "8561": {
@@ -2447,6 +2490,12 @@
             "monthly_yield": -0.3,
             "ytd_yield": 4.32,
             "total_assets": 356.62,
+            "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.11,
+            "ytd_yield": 4.43,
+            "total_assets": 352.6,
             "management_fee": 0.15
           }
         },
@@ -2836,6 +2885,12 @@
             "ytd_yield": 6.12,
             "total_assets": 34864.9,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.02,
+            "ytd_yield": 6.14,
+            "total_assets": 35218.57,
+            "management_fee": 0.15
           }
         },
         "13303": {
@@ -3224,6 +3279,12 @@
             "ytd_yield": 4.06,
             "total_assets": 402.88,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.2,
+            "ytd_yield": 4.27,
+            "total_assets": 412.79,
+            "management_fee": 0.15
           }
         },
         "13350": {
@@ -3429,6 +3490,12 @@
             "monthly_yield": 0.16,
             "ytd_yield": 12.55,
             "total_assets": 7016.19,
+            "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -0.32,
+            "ytd_yield": 12.19,
+            "total_assets": 6951.85,
             "management_fee": 0.15
           }
         },
@@ -3636,6 +3703,12 @@
             "ytd_yield": 9.42,
             "total_assets": 17263.73,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.81,
+            "ytd_yield": 10.31,
+            "total_assets": 17562.45,
+            "management_fee": 0.15
           }
         },
         "14277": {
@@ -3841,6 +3914,12 @@
             "monthly_yield": 1.0,
             "ytd_yield": 7.58,
             "total_assets": 447.42,
+            "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.95,
+            "ytd_yield": 8.61,
+            "total_assets": 449.75,
             "management_fee": 0.15
           }
         },
@@ -4048,6 +4127,12 @@
             "ytd_yield": 7.31,
             "total_assets": 623.13,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -0.11,
+            "ytd_yield": 7.19,
+            "total_assets": 614.26,
+            "management_fee": 0.15
           }
         },
         "14348": {
@@ -4254,6 +4339,12 @@
             "ytd_yield": 4.35,
             "total_assets": 18.9,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -2.63,
+            "ytd_yield": 1.61,
+            "total_assets": 17.74,
+            "management_fee": 0.15
           }
         },
         "15342": {
@@ -4424,6 +4515,12 @@
             "ytd_yield": 3.65,
             "total_assets": 779.05,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.52,
+            "ytd_yield": 4.19,
+            "total_assets": 804.43,
+            "management_fee": 0.15
           }
         },
         "15661": {
@@ -4504,6 +4601,12 @@
             "ytd_yield": 9.49,
             "total_assets": 387.46,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": 0.02,
+            "ytd_yield": 9.51,
+            "total_assets": 389.27,
+            "management_fee": 0.15
           }
         },
         "15783": {
@@ -4560,22 +4663,28 @@
             "ytd_yield": null,
             "total_assets": 295.7,
             "management_fee": 0.15
+          },
+          "202611": {
+            "monthly_yield": -1.36,
+            "ytd_yield": null,
+            "total_assets": 285.38,
+            "management_fee": 0.15
           }
         }
       },
       "trailing": {
         "2009": {
-          "period": "202610",
-          "ytd_yield": 7.25,
-          "trailing_1yr": 10.15,
-          "trailing_3yr": 48.07,
-          "trailing_5yr": 54.01,
-          "trailing_10yr": 125.53,
-          "avg_annual_3yr": 13.98,
-          "avg_annual_5yr": 9.02,
-          "sharpe_ratio": 1.24,
+          "period": "202611",
+          "ytd_yield": 6.21,
+          "trailing_1yr": 7.39,
+          "trailing_3yr": 43.23,
+          "trailing_5yr": 52.19,
+          "trailing_10yr": 123.34,
+          "avg_annual_3yr": 12.72,
+          "avg_annual_5yr": 8.76,
+          "sharpe_ratio": 1.12,
           "management_fee": 0.15,
-          "stock_exposure": 50.4
+          "stock_exposure": 51.6
         },
         "2012": {
           "period": "202512",
@@ -4591,17 +4700,17 @@
           "stock_exposure": 25.9
         },
         "2013": {
-          "period": "202610",
-          "ytd_yield": 6.24,
-          "trailing_1yr": 8.29,
-          "trailing_3yr": 34.69,
-          "trailing_5yr": 41.78,
-          "trailing_10yr": 97.34,
-          "avg_annual_3yr": 10.44,
-          "avg_annual_5yr": 7.23,
-          "sharpe_ratio": 1.35,
+          "period": "202611",
+          "ytd_yield": 5.66,
+          "trailing_1yr": 6.43,
+          "trailing_3yr": 31.6,
+          "trailing_5yr": 40.7,
+          "trailing_10yr": 96.25,
+          "avg_annual_3yr": 9.59,
+          "avg_annual_5yr": 7.07,
+          "sharpe_ratio": 1.21,
           "management_fee": 0.15,
-          "stock_exposure": 31.8
+          "stock_exposure": 32.5
         },
         "2014": {
           "period": "202606",
@@ -4617,17 +4726,17 @@
           "stock_exposure": 42.8
         },
         "2015": {
-          "period": "202610",
-          "ytd_yield": 7.43,
-          "trailing_1yr": 10.4,
-          "trailing_3yr": 46.88,
-          "trailing_5yr": 53.67,
-          "trailing_10yr": 131.14,
-          "avg_annual_3yr": 13.67,
-          "avg_annual_5yr": 8.97,
-          "sharpe_ratio": 1.33,
+          "period": "202611",
+          "ytd_yield": 6.36,
+          "trailing_1yr": 7.55,
+          "trailing_3yr": 42.28,
+          "trailing_5yr": 51.91,
+          "trailing_10yr": 128.83,
+          "avg_annual_3yr": 12.47,
+          "avg_annual_5yr": 8.72,
+          "sharpe_ratio": 1.19,
           "management_fee": 0.15,
-          "stock_exposure": 49.6
+          "stock_exposure": 51.0
         },
         "2016": {
           "period": "202606",
@@ -4643,17 +4752,17 @@
           "stock_exposure": 54.8
         },
         "2063": {
-          "period": "202610",
-          "ytd_yield": 8.8,
-          "trailing_1yr": 12.55,
-          "trailing_3yr": 66.83,
-          "trailing_5yr": 69.09,
-          "trailing_10yr": 170.94,
-          "avg_annual_3yr": 18.6,
-          "avg_annual_5yr": 11.08,
-          "sharpe_ratio": 1.18,
+          "period": "202611",
+          "ytd_yield": 6.68,
+          "trailing_1yr": 8.3,
+          "trailing_3yr": 57.57,
+          "trailing_5yr": 66.38,
+          "trailing_10yr": 165.65,
+          "avg_annual_3yr": 16.37,
+          "avg_annual_5yr": 10.72,
+          "sharpe_ratio": 1.05,
           "management_fee": 0.15,
-          "stock_exposure": 73.1
+          "stock_exposure": 74.7
         },
         "2064": {
           "period": "202406",
@@ -4669,17 +4778,17 @@
           "stock_exposure": 0.0
         },
         "2182": {
-          "period": "202610",
-          "ytd_yield": 6.15,
-          "trailing_1yr": 7.96,
-          "trailing_3yr": 42.83,
-          "trailing_5yr": 39.59,
-          "trailing_10yr": 86.24,
-          "avg_annual_3yr": 12.62,
-          "avg_annual_5yr": 6.9,
-          "sharpe_ratio": 0.84,
+          "period": "202611",
+          "ytd_yield": 5.38,
+          "trailing_1yr": 6.08,
+          "trailing_3yr": 36.73,
+          "trailing_5yr": 37.13,
+          "trailing_10yr": 84.9,
+          "avg_annual_3yr": 10.99,
+          "avg_annual_5yr": 6.52,
+          "sharpe_ratio": 0.75,
           "management_fee": 0.15,
-          "stock_exposure": 31.4
+          "stock_exposure": 51.3
         },
         "2183": {
           "period": "202606",
@@ -4695,41 +4804,41 @@
           "stock_exposure": 57.0
         },
         "2184": {
-          "period": "202610",
-          "ytd_yield": 8.24,
-          "trailing_1yr": 11.65,
-          "trailing_3yr": 54.54,
-          "trailing_5yr": 60.51,
-          "trailing_10yr": 143.66,
-          "avg_annual_3yr": 15.61,
-          "avg_annual_5yr": 9.93,
-          "sharpe_ratio": 1.3,
+          "period": "202611",
+          "ytd_yield": 6.79,
+          "trailing_1yr": 8.21,
+          "trailing_3yr": 48.53,
+          "trailing_5yr": 58.28,
+          "trailing_10yr": 140.4,
+          "avg_annual_3yr": 14.1,
+          "avg_annual_5yr": 9.62,
+          "sharpe_ratio": 1.16,
           "management_fee": 0.15,
-          "stock_exposure": 58.7
+          "stock_exposure": 59.4
         },
         "2212": {
-          "period": "202610",
-          "ytd_yield": 3.37,
-          "trailing_1yr": 3.81,
-          "trailing_3yr": 21.79,
-          "trailing_5yr": 22.34,
-          "trailing_10yr": 58.88,
-          "avg_annual_3yr": 6.79,
-          "avg_annual_5yr": 4.12,
-          "sharpe_ratio": 0.27,
+          "period": "202611",
+          "ytd_yield": 3.27,
+          "trailing_1yr": 3.15,
+          "trailing_3yr": 17.35,
+          "trailing_5yr": 20.09,
+          "trailing_10yr": 58.72,
+          "avg_annual_3yr": 5.48,
+          "avg_annual_5yr": 3.73,
+          "sharpe_ratio": 0.18,
           "management_fee": 0.15,
           "stock_exposure": 0.0
         },
         "8561": {
-          "period": "202610",
-          "ytd_yield": 4.32,
-          "trailing_1yr": 4.89,
-          "trailing_3yr": 22.09,
-          "trailing_5yr": 39.11,
-          "trailing_10yr": 79.28,
-          "avg_annual_3yr": 6.88,
-          "avg_annual_5yr": 6.82,
-          "sharpe_ratio": 1.89,
+          "period": "202611",
+          "ytd_yield": 4.43,
+          "trailing_1yr": 4.22,
+          "trailing_3yr": 20.88,
+          "trailing_5yr": 38.52,
+          "trailing_10yr": 79.48,
+          "avg_annual_3yr": 6.52,
+          "avg_annual_5yr": 6.73,
+          "sharpe_ratio": 1.79,
           "management_fee": 0.15,
           "stock_exposure": 0.0
         },
@@ -4747,17 +4856,17 @@
           "stock_exposure": 59.1
         },
         "12155": {
-          "period": "202610",
-          "ytd_yield": 6.12,
-          "trailing_1yr": 7.79,
-          "trailing_3yr": 32.02,
-          "trailing_5yr": 47.54,
-          "trailing_10yr": 80.78,
-          "avg_annual_3yr": 9.7,
-          "avg_annual_5yr": 8.09,
-          "sharpe_ratio": 2.2,
+          "period": "202611",
+          "ytd_yield": 6.14,
+          "trailing_1yr": 6.6,
+          "trailing_3yr": 30.11,
+          "trailing_5yr": 47.14,
+          "trailing_10yr": 80.82,
+          "avg_annual_3yr": 9.17,
+          "avg_annual_5yr": 8.03,
+          "sharpe_ratio": 2.09,
           "management_fee": 0.15,
-          "stock_exposure": 18.0
+          "stock_exposure": 19.5
         },
         "13303": {
           "period": "202606",
@@ -4773,87 +4882,87 @@
           "stock_exposure": 61.4
         },
         "13349": {
-          "period": "202610",
-          "ytd_yield": 4.06,
-          "trailing_1yr": 5.06,
-          "trailing_3yr": 21.86,
-          "trailing_5yr": 37.66,
-          "trailing_10yr": 44.32,
-          "avg_annual_3yr": 6.81,
-          "avg_annual_5yr": 6.6,
-          "sharpe_ratio": 0.93,
+          "period": "202611",
+          "ytd_yield": 4.27,
+          "trailing_1yr": 4.46,
+          "trailing_3yr": 23.45,
+          "trailing_5yr": 38.97,
+          "trailing_10yr": 44.61,
+          "avg_annual_3yr": 7.27,
+          "avg_annual_5yr": 6.8,
+          "sharpe_ratio": 0.94,
           "management_fee": 0.15,
-          "stock_exposure": 17.6
+          "stock_exposure": 19.0
         },
         "13350": {
-          "period": "202610",
-          "ytd_yield": 12.55,
-          "trailing_1yr": 13.65,
-          "trailing_3yr": 42.62,
-          "trailing_5yr": 58.15,
-          "trailing_10yr": 73.8,
-          "avg_annual_3yr": 12.56,
-          "avg_annual_5yr": 9.6,
-          "sharpe_ratio": 1.16,
+          "period": "202611",
+          "ytd_yield": 12.19,
+          "trailing_1yr": 12.8,
+          "trailing_3yr": 39.4,
+          "trailing_5yr": 59.52,
+          "trailing_10yr": 73.24,
+          "avg_annual_3yr": 11.71,
+          "avg_annual_5yr": 9.79,
+          "sharpe_ratio": 1.14,
           "management_fee": 0.15,
-          "stock_exposure": 73.0
+          "stock_exposure": 73.3
         },
         "13887": {
-          "period": "202610",
-          "ytd_yield": 9.42,
-          "trailing_1yr": 8.43,
-          "trailing_3yr": 41.41,
+          "period": "202611",
+          "ytd_yield": 10.31,
+          "trailing_1yr": 8.81,
+          "trailing_3yr": 41.14,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 12.24,
+          "avg_annual_3yr": 12.17,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.15,
-          "stock_exposure": 73.6
+          "stock_exposure": 74.0
         },
         "14277": {
-          "period": "202610",
-          "ytd_yield": 7.58,
-          "trailing_1yr": 7.66,
-          "trailing_3yr": 36.91,
+          "period": "202611",
+          "ytd_yield": 8.61,
+          "trailing_1yr": 7.69,
+          "trailing_3yr": 35.15,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 11.04,
+          "avg_annual_3yr": 10.56,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.15,
-          "stock_exposure": 67.8
+          "stock_exposure": 68.0
         },
         "14278": {
-          "period": "202610",
-          "ytd_yield": 7.31,
-          "trailing_1yr": 9.26,
-          "trailing_3yr": 44.67,
+          "period": "202611",
+          "ytd_yield": 7.19,
+          "trailing_1yr": 8.18,
+          "trailing_3yr": 39.65,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 13.1,
+          "avg_annual_3yr": 11.78,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.15,
-          "stock_exposure": 50.7
+          "stock_exposure": 50.5
         },
         "14348": {
-          "period": "202610",
-          "ytd_yield": 4.35,
-          "trailing_1yr": 2.52,
-          "trailing_3yr": 16.19,
+          "period": "202611",
+          "ytd_yield": 1.61,
+          "trailing_1yr": -0.41,
+          "trailing_3yr": 12.68,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 5.13,
+          "avg_annual_3yr": 4.06,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.15,
-          "stock_exposure": 67.7
+          "stock_exposure": 63.7
         },
         "15342": {
-          "period": "202610",
-          "ytd_yield": 3.65,
-          "trailing_1yr": 4.21,
+          "period": "202611",
+          "ytd_yield": 4.19,
+          "trailing_1yr": 4.33,
           "trailing_3yr": null,
           "trailing_5yr": null,
           "trailing_10yr": null,
@@ -4864,9 +4973,9 @@
           "stock_exposure": 0.0
         },
         "15661": {
-          "period": "202610",
-          "ytd_yield": 9.49,
-          "trailing_1yr": 10.29,
+          "period": "202611",
+          "ytd_yield": 9.51,
+          "trailing_1yr": 9.63,
           "trailing_3yr": null,
           "trailing_5yr": null,
           "trailing_10yr": null,
@@ -4874,10 +4983,10 @@
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.15,
-          "stock_exposure": 38.7
+          "stock_exposure": 36.1
         },
         "15783": {
-          "period": "202610",
+          "period": "202611",
           "ytd_yield": null,
           "trailing_1yr": null,
           "trailing_3yr": null,
@@ -4887,7 +4996,7 @@
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.15,
-          "stock_exposure": 71.0
+          "stock_exposure": 72.3
         }
       },
       "visible_tracks": [
@@ -4938,7 +5047,8 @@
         "202607",
         "202608",
         "202609",
-        "202610"
+        "202610",
+        "202611"
       ],
       "tracks_meta": {
         "962": "אנליסט השתלמות כללי",
@@ -4951,7 +5061,8 @@
         "8779": "אנליסט קרן השתלמות משולב סחיר",
         "13853": "אנליסט קרן השתלמות עוקב מדד S&P500",
         "15311": "אנליסט מסלולית - קרן השתלמות עוקב מדדים - גמיש",
-        "15312": "אנליסט מסלולית - קרן השתלמות עוקב מדדי מניות"
+        "15312": "אנליסט מסלולית - קרן השתלמות עוקב מדדי מניות",
+        "16014": "אנליסט מסלולית - קרן השתלמות מניות סחיר"
       },
       "tracks_monthly": {
         "962": {
@@ -5157,6 +5268,12 @@
             "monthly_yield": -0.27,
             "ytd_yield": 5.76,
             "total_assets": 22155.83,
+            "management_fee": 0.62
+          },
+          "202611": {
+            "monthly_yield": -0.78,
+            "ytd_yield": 4.94,
+            "total_assets": 21802.65,
             "management_fee": 0.62
           }
         },
@@ -5364,6 +5481,12 @@
             "ytd_yield": 10.1,
             "total_assets": 17298.83,
             "management_fee": 0.63
+          },
+          "202611": {
+            "monthly_yield": -2.88,
+            "ytd_yield": 6.93,
+            "total_assets": 16621.13,
+            "management_fee": 0.63
           }
         },
         "972": {
@@ -5569,6 +5692,12 @@
             "monthly_yield": 0.22,
             "ytd_yield": 3.07,
             "total_assets": 248.17,
+            "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": 0.55,
+            "ytd_yield": 3.64,
+            "total_assets": 248.6,
             "management_fee": 0.61
           }
         },
@@ -5776,6 +5905,12 @@
             "ytd_yield": 3.14,
             "total_assets": 66.68,
             "management_fee": 0.58
+          },
+          "202611": {
+            "monthly_yield": 0.44,
+            "ytd_yield": 3.59,
+            "total_assets": 70.18,
+            "management_fee": 0.58
           }
         },
         "1535": {
@@ -5981,6 +6116,12 @@
             "monthly_yield": 0.28,
             "ytd_yield": 3.32,
             "total_assets": 111.14,
+            "management_fee": 0.58
+          },
+          "202611": {
+            "monthly_yield": 0.27,
+            "ytd_yield": 3.6,
+            "total_assets": 121.54,
             "management_fee": 0.58
           }
         },
@@ -6226,6 +6367,12 @@
             "ytd_yield": 4.25,
             "total_assets": 561.76,
             "management_fee": 0.5
+          },
+          "202611": {
+            "monthly_yield": 0.21,
+            "ytd_yield": 4.47,
+            "total_assets": 569.5,
+            "management_fee": 0.5
           }
         },
         "8779": {
@@ -6431,6 +6578,12 @@
             "monthly_yield": 2.61,
             "ytd_yield": 2.12,
             "total_assets": 551.78,
+            "management_fee": 0.62
+          },
+          "202611": {
+            "monthly_yield": 4.04,
+            "ytd_yield": 6.25,
+            "total_assets": 539.77,
             "management_fee": 0.62
           }
         },
@@ -6638,6 +6791,12 @@
             "ytd_yield": 10.36,
             "total_assets": 1504.8,
             "management_fee": 0.62
+          },
+          "202611": {
+            "monthly_yield": 0.99,
+            "ytd_yield": 11.45,
+            "total_assets": 1514.18,
+            "management_fee": 0.62
           }
         },
         "15311": {
@@ -6813,6 +6972,12 @@
             "monthly_yield": -1.91,
             "ytd_yield": 2.11,
             "total_assets": 1416.98,
+            "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": -0.58,
+            "ytd_yield": 1.52,
+            "total_assets": 1352.06,
             "management_fee": 0.61
           }
         },
@@ -6990,71 +7155,85 @@
             "ytd_yield": 19.05,
             "total_assets": 434.36,
             "management_fee": 0.62
+          },
+          "202611": {
+            "monthly_yield": -3.54,
+            "ytd_yield": 14.83,
+            "total_assets": 448.88,
+            "management_fee": 0.62
+          }
+        },
+        "16014": {
+          "202611": {
+            "monthly_yield": null,
+            "ytd_yield": null,
+            "total_assets": 2.41,
+            "management_fee": null
           }
         }
       },
       "trailing": {
         "962": {
-          "period": "202610",
-          "ytd_yield": 5.76,
-          "trailing_1yr": 7.55,
-          "trailing_3yr": 48.53,
-          "trailing_5yr": 46.5,
-          "trailing_10yr": 109.26,
-          "avg_annual_3yr": 14.1,
-          "avg_annual_5yr": 7.94,
-          "sharpe_ratio": 0.98,
+          "period": "202611",
+          "ytd_yield": 4.94,
+          "trailing_1yr": 5.73,
+          "trailing_3yr": 42.14,
+          "trailing_5yr": 44.9,
+          "trailing_10yr": 107.63,
+          "avg_annual_3yr": 12.44,
+          "avg_annual_5yr": 7.7,
+          "sharpe_ratio": 0.89,
           "management_fee": 0.62,
-          "stock_exposure": 50.7
+          "stock_exposure": 51.4
         },
         "963": {
-          "period": "202610",
-          "ytd_yield": 10.1,
-          "trailing_1yr": 12.19,
-          "trailing_3yr": 81.51,
-          "trailing_5yr": 72.1,
-          "trailing_10yr": 240.44,
-          "avg_annual_3yr": 21.98,
-          "avg_annual_5yr": 11.47,
-          "sharpe_ratio": 0.91,
+          "period": "202611",
+          "ytd_yield": 6.93,
+          "trailing_1yr": 8.0,
+          "trailing_3yr": 65.82,
+          "trailing_5yr": 66.02,
+          "trailing_10yr": 230.63,
+          "avg_annual_3yr": 18.36,
+          "avg_annual_5yr": 10.67,
+          "sharpe_ratio": 0.78,
           "management_fee": 0.63,
-          "stock_exposure": 100.7
+          "stock_exposure": 99.9
         },
         "972": {
-          "period": "202610",
-          "ytd_yield": 3.07,
-          "trailing_1yr": 3.93,
-          "trailing_3yr": 18.99,
-          "trailing_5yr": 13.74,
-          "trailing_10yr": 30.66,
-          "avg_annual_3yr": 5.97,
-          "avg_annual_5yr": 2.61,
-          "sharpe_ratio": -0.05,
+          "period": "202611",
+          "ytd_yield": 3.64,
+          "trailing_1yr": 4.0,
+          "trailing_3yr": 16.83,
+          "trailing_5yr": 14.0,
+          "trailing_10yr": 31.38,
+          "avg_annual_3yr": 5.32,
+          "avg_annual_5yr": 2.66,
+          "sharpe_ratio": -0.02,
           "management_fee": 0.61,
           "stock_exposure": 1.2
         },
         "973": {
-          "period": "202610",
-          "ytd_yield": 3.14,
-          "trailing_1yr": 3.85,
-          "trailing_3yr": 17.03,
-          "trailing_5yr": 10.23,
-          "trailing_10yr": 21.63,
-          "avg_annual_3yr": 5.38,
-          "avg_annual_5yr": 1.97,
-          "sharpe_ratio": -0.28,
+          "period": "202611",
+          "ytd_yield": 3.59,
+          "trailing_1yr": 3.91,
+          "trailing_3yr": 15.09,
+          "trailing_5yr": 10.13,
+          "trailing_10yr": 22.17,
+          "avg_annual_3yr": 4.8,
+          "avg_annual_5yr": 1.95,
+          "sharpe_ratio": -0.27,
           "management_fee": 0.58,
           "stock_exposure": 0.0
         },
         "1535": {
-          "period": "202610",
-          "ytd_yield": 3.32,
-          "trailing_1yr": 4.06,
-          "trailing_3yr": 13.36,
-          "trailing_5yr": 17.33,
-          "trailing_10yr": 18.87,
-          "avg_annual_3yr": 4.27,
-          "avg_annual_5yr": 3.25,
+          "period": "202611",
+          "ytd_yield": 3.6,
+          "trailing_1yr": 3.98,
+          "trailing_3yr": 13.19,
+          "trailing_5yr": 17.6,
+          "trailing_10yr": 19.19,
+          "avg_annual_3yr": 4.22,
+          "avg_annual_5yr": 3.3,
           "sharpe_ratio": -0.13,
           "management_fee": 0.58,
           "stock_exposure": 0.0
@@ -7073,48 +7252,48 @@
           "stock_exposure": 9.2
         },
         "8679": {
-          "period": "202610",
-          "ytd_yield": 4.25,
-          "trailing_1yr": 5.21,
-          "trailing_3yr": 29.98,
-          "trailing_5yr": 24.6,
-          "trailing_10yr": 55.24,
-          "avg_annual_3yr": 9.13,
-          "avg_annual_5yr": 4.5,
-          "sharpe_ratio": 0.6,
+          "period": "202611",
+          "ytd_yield": 4.47,
+          "trailing_1yr": 4.97,
+          "trailing_3yr": 26.9,
+          "trailing_5yr": 24.13,
+          "trailing_10yr": 55.56,
+          "avg_annual_3yr": 8.26,
+          "avg_annual_5yr": 4.42,
+          "sharpe_ratio": 0.57,
           "management_fee": 0.5,
-          "stock_exposure": 21.5
+          "stock_exposure": 23.2
         },
         "8779": {
-          "period": "202610",
-          "ytd_yield": 2.12,
-          "trailing_1yr": 0.66,
-          "trailing_3yr": 10.89,
-          "trailing_5yr": 27.66,
-          "trailing_10yr": 60.93,
-          "avg_annual_3yr": 3.51,
-          "avg_annual_5yr": 5.01,
-          "sharpe_ratio": 0.17,
+          "period": "202611",
+          "ytd_yield": 6.25,
+          "trailing_1yr": 4.08,
+          "trailing_3yr": 17.8,
+          "trailing_5yr": 33.29,
+          "trailing_10yr": 67.43,
+          "avg_annual_3yr": 5.61,
+          "avg_annual_5yr": 5.92,
+          "sharpe_ratio": 0.35,
           "management_fee": 0.62,
-          "stock_exposure": 47.6
+          "stock_exposure": 47.5
         },
         "13853": {
-          "period": "202610",
-          "ytd_yield": 10.36,
-          "trailing_1yr": 8.56,
-          "trailing_3yr": 46.55,
+          "period": "202611",
+          "ytd_yield": 11.45,
+          "trailing_1yr": 9.4,
+          "trailing_3yr": 46.46,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 13.59,
+          "avg_annual_3yr": 13.56,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.62,
-          "stock_exposure": 100.4
+          "stock_exposure": 100.2
         },
         "15311": {
-          "period": "202610",
-          "ytd_yield": 2.11,
-          "trailing_1yr": 10.02,
+          "period": "202611",
+          "ytd_yield": 1.52,
+          "trailing_1yr": 6.12,
           "trailing_3yr": null,
           "trailing_5yr": null,
           "trailing_10yr": null,
@@ -7122,12 +7301,12 @@
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.61,
-          "stock_exposure": 100.6
+          "stock_exposure": 100.3
         },
         "15312": {
-          "period": "202610",
-          "ytd_yield": 19.05,
-          "trailing_1yr": 14.76,
+          "period": "202611",
+          "ytd_yield": 14.83,
+          "trailing_1yr": 13.18,
           "trailing_3yr": null,
           "trailing_5yr": null,
           "trailing_10yr": null,
@@ -7135,7 +7314,20 @@
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.62,
-          "stock_exposure": 98.7
+          "stock_exposure": 99.1
+        },
+        "16014": {
+          "period": "202611",
+          "ytd_yield": null,
+          "trailing_1yr": null,
+          "trailing_3yr": null,
+          "trailing_5yr": null,
+          "trailing_10yr": null,
+          "avg_annual_3yr": null,
+          "avg_annual_5yr": null,
+          "sharpe_ratio": null,
+          "management_fee": null,
+          "stock_exposure": 98.8
         }
       },
       "visible_tracks": [
@@ -7185,7 +7377,8 @@
         "202607",
         "202608",
         "202609",
-        "202610"
+        "202610",
+        "202611"
       ],
       "tracks_meta": {
         "14077": "עמ\"י קופת גמל להשקעה- מסלול כללי",
@@ -7398,6 +7591,12 @@
             "ytd_yield": 5.6,
             "total_assets": 38.29,
             "management_fee": 0.39
+          },
+          "202611": {
+            "monthly_yield": -1.39,
+            "ytd_yield": 4.13,
+            "total_assets": 37.8,
+            "management_fee": 0.39
           }
         },
         "14078": {
@@ -7603,6 +7802,12 @@
             "monthly_yield": 0.01,
             "ytd_yield": 4.11,
             "total_assets": 4.55,
+            "management_fee": 0.39
+          },
+          "202611": {
+            "monthly_yield": -0.02,
+            "ytd_yield": 4.09,
+            "total_assets": 4.07,
             "management_fee": 0.39
           }
         },
@@ -7810,6 +8015,12 @@
             "ytd_yield": 8.59,
             "total_assets": 20.67,
             "management_fee": 0.39
+          },
+          "202611": {
+            "monthly_yield": -3.04,
+            "ytd_yield": 5.29,
+            "total_assets": 20.27,
+            "management_fee": 0.39
           }
         },
         "15394": {
@@ -7980,53 +8191,59 @@
             "ytd_yield": 10.3,
             "total_assets": 6.35,
             "management_fee": 0.39
+          },
+          "202611": {
+            "monthly_yield": 0.71,
+            "ytd_yield": 11.08,
+            "total_assets": 6.48,
+            "management_fee": 0.39
           }
         }
       },
       "trailing": {
         "14077": {
-          "period": "202610",
-          "ytd_yield": 5.6,
-          "trailing_1yr": 7.41,
-          "trailing_3yr": 44.2,
+          "period": "202611",
+          "ytd_yield": 4.13,
+          "trailing_1yr": 5.24,
+          "trailing_3yr": 37.11,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 12.98,
+          "avg_annual_3yr": 11.09,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.39,
-          "stock_exposure": 49.8
+          "stock_exposure": 50.2
         },
         "14078": {
-          "period": "202610",
-          "ytd_yield": 4.11,
-          "trailing_1yr": 5.19,
-          "trailing_3yr": 26.98,
+          "period": "202611",
+          "ytd_yield": 4.09,
+          "trailing_1yr": 4.73,
+          "trailing_3yr": 23.99,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 8.29,
+          "avg_annual_3yr": 7.43,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.39,
-          "stock_exposure": 24.0
+          "stock_exposure": 23.8
         },
         "14079": {
-          "period": "202610",
-          "ytd_yield": 8.59,
-          "trailing_1yr": 12.3,
-          "trailing_3yr": 78.92,
+          "period": "202611",
+          "ytd_yield": 5.29,
+          "trailing_1yr": 7.4,
+          "trailing_3yr": 65.41,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 21.4,
+          "avg_annual_3yr": 18.26,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.39,
-          "stock_exposure": 98.9
+          "stock_exposure": 98.7
         },
         "15394": {
-          "period": "202610",
-          "ytd_yield": 10.3,
-          "trailing_1yr": 8.54,
+          "period": "202611",
+          "ytd_yield": 11.08,
+          "trailing_1yr": 9.4,
           "trailing_3yr": null,
           "trailing_5yr": null,
           "trailing_10yr": null,
@@ -8034,7 +8251,7 @@
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.39,
-          "stock_exposure": 99.8
+          "stock_exposure": 99.1
         }
       },
       "visible_tracks": null
@@ -8078,7 +8295,8 @@
         "202607",
         "202608",
         "202609",
-        "202610"
+        "202610",
+        "202611"
       ],
       "tracks_meta": {
         "7834": "אנליסט מסלולית - קופת גמל להשקעה כללי",
@@ -8089,7 +8307,8 @@
         "7843": "אנליסט מסלולית - קופת גמל להשקעה עוקב מדדים - גמיש",
         "7986": "אנליסט מסלולית - קופת גמל להשקעה אשראי ואג\"ח עד 25% מניות",
         "13854": "אנליסט מסלולית - קופת גמל להשקעה עוקב מדד S&P500",
-        "15309": "אנליסט מסלולית - קופת גמל להשקעה עוקב מדדי מניות"
+        "15309": "אנליסט מסלולית - קופת גמל להשקעה עוקב מדדי מניות",
+        "16015": "אנליסט מסלולית - קופת גמל להשקעה מניות סחיר"
       },
       "tracks_monthly": {
         "7834": {
@@ -8295,6 +8514,12 @@
             "monthly_yield": -0.32,
             "ytd_yield": 6.05,
             "total_assets": 4281.22,
+            "management_fee": 0.62
+          },
+          "202611": {
+            "monthly_yield": -0.8,
+            "ytd_yield": 5.2,
+            "total_assets": 4231.11,
             "management_fee": 0.62
           }
         },
@@ -8502,6 +8727,12 @@
             "ytd_yield": 9.95,
             "total_assets": 6523.96,
             "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": -2.88,
+            "ytd_yield": 6.79,
+            "total_assets": 6310.1,
+            "management_fee": 0.61
           }
         },
         "7837": {
@@ -8707,6 +8938,12 @@
             "monthly_yield": 0.15,
             "ytd_yield": 2.9,
             "total_assets": 104.88,
+            "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": 0.49,
+            "ytd_yield": 3.41,
+            "total_assets": 107.69,
             "management_fee": 0.61
           }
         },
@@ -8914,6 +9151,12 @@
             "ytd_yield": 3.34,
             "total_assets": 48.97,
             "management_fee": 0.58
+          },
+          "202611": {
+            "monthly_yield": 0.26,
+            "ytd_yield": 3.61,
+            "total_assets": 53.65,
+            "management_fee": 0.58
           }
         },
         "7842": {
@@ -9119,6 +9362,12 @@
             "monthly_yield": 2.32,
             "ytd_yield": 1.91,
             "total_assets": 143.2,
+            "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": 3.71,
+            "ytd_yield": 5.69,
+            "total_assets": 141.14,
             "management_fee": 0.61
           }
         },
@@ -9326,6 +9575,12 @@
             "ytd_yield": 2.17,
             "total_assets": 967.87,
             "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": -0.58,
+            "ytd_yield": 1.58,
+            "total_assets": 935.85,
+            "management_fee": 0.61
           }
         },
         "7986": {
@@ -9531,6 +9786,12 @@
             "monthly_yield": 0.17,
             "ytd_yield": 4.66,
             "total_assets": 216.46,
+            "management_fee": 0.61
+          },
+          "202611": {
+            "monthly_yield": 0.18,
+            "ytd_yield": 4.85,
+            "total_assets": 220.05,
             "management_fee": 0.61
           }
         },
@@ -9738,6 +9999,12 @@
             "ytd_yield": 10.32,
             "total_assets": 1080.6,
             "management_fee": 0.56
+          },
+          "202611": {
+            "monthly_yield": 0.98,
+            "ytd_yield": 11.4,
+            "total_assets": 1091.97,
+            "management_fee": 0.56
           }
         },
         "15309": {
@@ -9914,118 +10181,132 @@
             "ytd_yield": 19.03,
             "total_assets": 248.85,
             "management_fee": 0.6
+          },
+          "202611": {
+            "monthly_yield": -3.47,
+            "ytd_yield": 14.9,
+            "total_assets": 262.28,
+            "management_fee": 0.6
+          }
+        },
+        "16015": {
+          "202611": {
+            "monthly_yield": null,
+            "ytd_yield": null,
+            "total_assets": 0.96,
+            "management_fee": null
           }
         }
       },
       "trailing": {
         "7834": {
-          "period": "202610",
-          "ytd_yield": 6.05,
-          "trailing_1yr": 7.77,
-          "trailing_3yr": 46.32,
-          "trailing_5yr": 43.56,
+          "period": "202611",
+          "ytd_yield": 5.2,
+          "trailing_1yr": 6.08,
+          "trailing_3yr": 40.02,
+          "trailing_5yr": 41.32,
           "trailing_10yr": null,
-          "avg_annual_3yr": 13.53,
-          "avg_annual_5yr": 7.5,
-          "sharpe_ratio": 0.89,
+          "avg_annual_3yr": 11.87,
+          "avg_annual_5yr": 7.16,
+          "sharpe_ratio": 0.8,
           "management_fee": 0.62,
-          "stock_exposure": 51.6
+          "stock_exposure": 52.3
         },
         "7836": {
-          "period": "202610",
-          "ytd_yield": 9.95,
-          "trailing_1yr": 12.04,
-          "trailing_3yr": 81.83,
-          "trailing_5yr": 71.02,
+          "period": "202611",
+          "ytd_yield": 6.79,
+          "trailing_1yr": 7.84,
+          "trailing_3yr": 66.14,
+          "trailing_5yr": 64.94,
           "trailing_10yr": null,
-          "avg_annual_3yr": 22.05,
-          "avg_annual_5yr": 11.33,
-          "sharpe_ratio": 0.89,
+          "avg_annual_3yr": 18.44,
+          "avg_annual_5yr": 10.53,
+          "sharpe_ratio": 0.77,
           "management_fee": 0.61,
-          "stock_exposure": 100.3
+          "stock_exposure": 99.6
         },
         "7837": {
-          "period": "202610",
-          "ytd_yield": 2.9,
-          "trailing_1yr": 3.68,
-          "trailing_3yr": 18.88,
-          "trailing_5yr": 13.04,
+          "period": "202611",
+          "ytd_yield": 3.41,
+          "trailing_1yr": 3.77,
+          "trailing_3yr": 16.57,
+          "trailing_5yr": 13.17,
           "trailing_10yr": null,
-          "avg_annual_3yr": 5.93,
-          "avg_annual_5yr": 2.48,
-          "sharpe_ratio": -0.09,
+          "avg_annual_3yr": 5.24,
+          "avg_annual_5yr": 2.51,
+          "sharpe_ratio": -0.07,
           "management_fee": 0.61,
           "stock_exposure": 0.8
         },
         "7839": {
-          "period": "202610",
-          "ytd_yield": 3.34,
-          "trailing_1yr": 4.08,
-          "trailing_3yr": 13.47,
-          "trailing_5yr": 17.57,
+          "period": "202611",
+          "ytd_yield": 3.61,
+          "trailing_1yr": 3.99,
+          "trailing_3yr": 13.29,
+          "trailing_5yr": 17.83,
           "trailing_10yr": null,
-          "avg_annual_3yr": 4.3,
-          "avg_annual_5yr": 3.29,
-          "sharpe_ratio": 0,
+          "avg_annual_3yr": 4.25,
+          "avg_annual_5yr": 3.34,
+          "sharpe_ratio": -0.02,
           "management_fee": 0.58,
           "stock_exposure": 0.0
         },
         "7842": {
-          "period": "202610",
-          "ytd_yield": 1.91,
-          "trailing_1yr": 0.43,
-          "trailing_3yr": 10.76,
-          "trailing_5yr": 26.57,
+          "period": "202611",
+          "ytd_yield": 5.69,
+          "trailing_1yr": 3.51,
+          "trailing_3yr": 17.19,
+          "trailing_5yr": 31.42,
           "trailing_10yr": null,
-          "avg_annual_3yr": 3.47,
-          "avg_annual_5yr": 4.83,
-          "sharpe_ratio": 0.15,
+          "avg_annual_3yr": 5.43,
+          "avg_annual_5yr": 5.62,
+          "sharpe_ratio": 0.32,
           "management_fee": 0.61,
-          "stock_exposure": 46.6
+          "stock_exposure": 46.4
         },
         "7843": {
-          "period": "202610",
-          "ytd_yield": 2.17,
-          "trailing_1yr": 10.08,
-          "trailing_3yr": 102.45,
-          "trailing_5yr": 97.21,
+          "period": "202611",
+          "ytd_yield": 1.58,
+          "trailing_1yr": 6.18,
+          "trailing_3yr": 94.55,
+          "trailing_5yr": 95.2,
           "trailing_10yr": null,
-          "avg_annual_3yr": 26.5,
-          "avg_annual_5yr": 14.55,
-          "sharpe_ratio": 1.02,
+          "avg_annual_3yr": 24.84,
+          "avg_annual_5yr": 14.31,
+          "sharpe_ratio": 0.98,
           "management_fee": 0.61,
-          "stock_exposure": 100.6
+          "stock_exposure": 100.1
         },
         "7986": {
-          "period": "202610",
-          "ytd_yield": 4.66,
-          "trailing_1yr": 5.81,
-          "trailing_3yr": 30.75,
-          "trailing_5yr": 24.85,
+          "period": "202611",
+          "ytd_yield": 4.85,
+          "trailing_1yr": 5.45,
+          "trailing_3yr": 27.62,
+          "trailing_5yr": 24.29,
           "trailing_10yr": null,
-          "avg_annual_3yr": 9.35,
-          "avg_annual_5yr": 4.54,
-          "sharpe_ratio": 0.62,
+          "avg_annual_3yr": 8.47,
+          "avg_annual_5yr": 4.44,
+          "sharpe_ratio": 0.59,
           "management_fee": 0.61,
-          "stock_exposure": 21.3
+          "stock_exposure": 23.2
         },
         "13854": {
-          "period": "202610",
-          "ytd_yield": 10.32,
-          "trailing_1yr": 8.51,
-          "trailing_3yr": 46.57,
+          "period": "202611",
+          "ytd_yield": 11.4,
+          "trailing_1yr": 9.35,
+          "trailing_3yr": 46.45,
           "trailing_5yr": null,
           "trailing_10yr": null,
-          "avg_annual_3yr": 13.59,
+          "avg_annual_3yr": 13.56,
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.56,
           "stock_exposure": 100.0
         },
         "15309": {
-          "period": "202610",
-          "ytd_yield": 19.03,
-          "trailing_1yr": 14.76,
+          "period": "202611",
+          "ytd_yield": 14.9,
+          "trailing_1yr": 13.31,
           "trailing_3yr": null,
           "trailing_5yr": null,
           "trailing_10yr": null,
@@ -10033,7 +10314,20 @@
           "avg_annual_5yr": null,
           "sharpe_ratio": null,
           "management_fee": 0.6,
-          "stock_exposure": 98.2
+          "stock_exposure": 98.9
+        },
+        "16015": {
+          "period": "202611",
+          "ytd_yield": null,
+          "trailing_1yr": null,
+          "trailing_3yr": null,
+          "trailing_5yr": null,
+          "trailing_10yr": null,
+          "avg_annual_3yr": null,
+          "avg_annual_5yr": null,
+          "sharpe_ratio": null,
+          "management_fee": null,
+          "stock_exposure": 95.8
         }
       },
       "visible_tracks": [
